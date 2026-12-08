@@ -4,6 +4,8 @@ Thank you for your interest in contributing to Nasdara Morse Decoder!
 
 Nasdara Morse Decoder welcomes community contributions, suggestions, bug fixes, and new features.
 
+> **Note:** This project is currently considered feature-complete ("as-is") with no obligation of future official updates. Pull Requests may not be actively reviewed or merged; for immediate server-specific customizations, please refer to the non-commercial Server Pack repack permissions in the `LICENSE` file.
+
 To maintain code quality, project integrity, compatibility, and respect for intellectual property, all contributors must follow the guidelines below.
 
 By submitting a Pull Request, you acknowledge and agree to the terms established in the repository's LICENSE and this document.
@@ -59,7 +61,7 @@ Every Pull Request must include:
 - Testing information and results.
 - References and licensing information for any third-party code or dependencies.
 
-Large changes, new systems, or integrations with other DayZ mods should preferably be discussed with the maintainer before implementation.
+Large changes, new systems, or integrations with other DayZ mods may be rejected if they add ongoing maintenance overhead; consider maintaining a fork or a non-commercial server-specific repack instead.
 
 ## 4. Code Quality and Compatibility
 
