@@ -8,6 +8,13 @@
 
 ---
 
+## TODO & Ideas Welcome
+- [ ] **Modular Map Integration API File:** Looking for contributors to create a dedicated API file inside **Nasdara Morse Decoder** (following official Bohemia Interactive Enforce Script standards) to make it easier for third-party map mods to connect and consume bunker data.
+- [ ] **LBmaster Groups API Bridge:** Add a bridge file inside **Nasdara Morse Decoder** (using `#ifdef LBmaster_Groups`) to connect `NasdaraMapCoordsAPI` with LBmaster map markers.
+- 💡 **Have ideas to improve the mod?** Feel free to open an [Issue](https://github.com/Whonixxx/Nasdara-Morse-Decoder/issues) and share your thoughts before coding so we can discuss it first!
+
+---
+
 ## ✨ Features & Supported Languages
 
 - **Immersive Sequential Decoding:** Waits a few seconds after each bunker's Morse transmission finishes before displaying its coordinates and password.
